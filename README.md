@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Javan Owiti 👋
 
-<!--
-**javanowiti26/javanowiti26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data Analyst
 
-Here are some ideas to get you started:
+I am passionate about using data to solve problems and support better decision-making. I enjoy cleaning, analyzing, and visualizing data to uncover meaningful insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Skills
+
+* Power BI
+* SQL
+* Excel
+* Python
+* Data Visualization
+* Data Analysis
+
+#### What You'll Find Here
+
+* Power BI Dashboards
+* Data Analysis Projects
+* SQL Queries
+* Excel Reports
+* Data Visualization Work
+
+#### Currently Learning
+
+* Advanced Power BI
+* Python for Data Analytics
+* Machine Learning
+
+#### Connect With Me
+
+* LinkedIn: https://www.linkedin.com/in/javan-okelo-177733212/
+* Email: javanowiti26@gmail.com
+
+*"Turning data into actionable insights."*
+
